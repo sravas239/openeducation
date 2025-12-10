@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="0.278" tests="1" skipped="0" failures="1" errors="0">
+<testcase classname="Login functionality" name="Login with valid credentials" time="0.034">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.WebDriver.get(String)&quot; because &quot;this.driver&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.WebDriver.get(String)" because "this.driver" is null
+	at StepDefinition.LoginSteps.user_is_on_login_page(LoginSteps.java:22)
+	at ✽.user is on login page(file:///C:/Users/Admin/programs/OpenEduCatBdd/src/test/resources/Features/openedulogin.feature:4)
+]]>
+</failure>
+<system-out><![CDATA[
+Given user is on login page.................................................failed
+When user enters login username as "johndoe@example.com"....................skipped
+And user enters login password as "Password123".............................skipped
+And user clicks login.......................................................skipped
+Then user should see dashboard..............................................skipped
+]]></system-out>
+</testcase>
+</testsuite>
